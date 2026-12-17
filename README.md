@@ -2,7 +2,7 @@
 
 Aplicação web que converte valores entre moedas consultando cotações de uma API externa. Feita com HTML, CSS e JavaScript puro.
 
-![Tela da aplicação](tela.png)
+![Tela da aplicação](tela.jpeg)
 
 ## Funcionalidades
 

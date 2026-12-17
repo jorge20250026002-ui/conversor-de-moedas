@@ -189,4 +189,4 @@ select { cursor: pointer; text-overflow: ellipsis; }
   .inverter { order: 3; width: 100%; }
   body::before { font-size: 220px; }
   body::after { font-size: 240px; }
-}
+}   
