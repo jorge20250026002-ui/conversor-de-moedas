@@ -6,21 +6,17 @@
   <title>Conversor de Moedas</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="pagina">
-    <div class="estrelas" aria-hidden="true"></div>
-
     <main class="card">
-      <h1 class="titulo" aria-label="Conversor de moedas">
-        <span class="t1">Conversor</span>
-        <span class="t2"><i>✶</i><span>de moedas</span><i>✶</i></span>
-      </h1>
-      <p class="sub">Cotações diárias do Banco Central Europeu</p>
-
-      <div class="estrelas interna" aria-hidden="true"></div>
+      <header class="cabecalho">
+        <span class="selo">Mercado de câmbio</span>
+        <h1>Conversor de Moedas</h1>
+        <p class="sub">Cotações diárias do Banco Central Europeu</p>
+      </header>
 
       <form id="form" class="form">
         <label class="campo">Valor
@@ -41,9 +37,9 @@
       </form>
 
       <section id="resultado" class="resultado" aria-live="polite"></section>
-    </main>
 
-    <div class="estrelas base" aria-hidden="true"></div>
+      <p class="fonte">Fonte: Frankfurter API · valores meramente informativos</p>
+    </main>
   </div>
 
   <script src="script.js"></script>
